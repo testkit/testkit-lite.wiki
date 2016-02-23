@@ -30,6 +30,7 @@ For Host PC (ubuntu12.04 and ubuntu12.10) Please make sure a set of basic packag
 * python(>=2.7)
 * python-pip
 * python-requests  
+
 You can run the following commands to install needed packages:  
 `sudo apt-get install python-pip`  
 `sudo pip install requests`
