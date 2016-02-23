@@ -15,7 +15,9 @@ Testkit-lite is a light-weight testing execution framework, composed by 5 compon
 Tinyweb is deployed on Host PC for testing Windows device. For other device testing, Tinyweb is deployed on device. 
 
 # Binary Packages
-Release Repo: 
-[https://github.com/testkit/testkit-stub/releases](https://github.com/testkit/testkit-stub/releases) 
-[https://github.com/testkit/testkit-lite/releases](https://github.com/testkit/testkit-lite/releases) 
-[https://github.com/testkit/tinyweb/releases](https://github.com/testkit/tinyweb/releases) 
+Release Repo:  
+[https://github.com/testkit/testkit-stub/releases](https://github.com/testkit/testkit-stub/releases)  
+[https://github.com/testkit/testkit-lite/releases](https://github.com/testkit/testkit-lite/releases)  
+[https://github.com/testkit/tinyweb/releases](https://github.com/testkit/tinyweb/releases)   
+
+
