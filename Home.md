@@ -9,3 +9,5 @@ Testkit-lite is a light-weight testing execution framework, composed by 5 compon
 
 
 # Architecture
+
+![](https://github.com/testkit/testkit-lite/blob/master/doc/resources/testkit-lite-arch.jpg)
