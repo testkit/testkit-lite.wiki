@@ -34,3 +34,12 @@ For Host PC (ubuntu12.04 and ubuntu12.10) Please make sure a set of basic packag
 You can run the following commands to install needed packages:  
 `sudo apt-get install python-pip`  
 `sudo pip install requests`
+
+## Device Preparation
+
+Connect Target Device to Host with USB line. ...
+
+## Installation on Host
+
+### Install from deb/rpm package
+
