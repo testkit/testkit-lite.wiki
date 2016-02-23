@@ -21,3 +21,15 @@ Release Repo:
 [https://github.com/testkit/tinyweb/releases](https://github.com/testkit/tinyweb/releases)   
 
 
+# Installation
+
+## Host Preparation
+
+Please make sure a set of basic packages have been installed: With TCT usage, you can get them prepared automatically  
+For Host PC (ubuntu12.04 and ubuntu12.10) Please make sure a set of basic packages have been installed:  
+* python(>=2.7)
+* python-pip
+* python-requests  
+You can run the following commands to install needed packages:  
+`sudo apt-get install python-pip`  
+`sudo pip install requests`
