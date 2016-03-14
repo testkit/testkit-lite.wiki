@@ -112,7 +112,7 @@ Connect Target Device to Host with USB line. ...
 For several Web test suite, Tinyweb is required as a web server that runs on the device and provides possible test resources (HTTP directory, CGI, WebSocket service) for Web TCs.
 
 ### Install testkit-stub on Windows device
-* Copy the binary of testkit-stub into the same folder with “pthreadGC2.dll”.
-* For deploying “pthreadGC2.dll”
-** Dowload the release package of “pthread-w32” from https://www.sourceware.org/pthreads-win32/
-** extract the release package, the dll is in <PTHREAD-W32_HOME>\Pre-built.2/dll\x86\pthreadGC2.dll
+Copy the binary of testkit-stub into the same folder with “pthreadGC2.dll”.
+For deploying “pthreadGC2.dll”
+* Dowload the release package of “pthread-w32” from https://www.sourceware.org/pthreads-win32/
+* extract the release package, the dll is in <PTHREAD-W32_HOME>\Pre-built.2/dll\x86\pthreadGC2.dll
