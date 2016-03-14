@@ -53,3 +53,26 @@ Connect Target Device to Host with USB line. ...
 
 ### Install from Source Code
 * Download latest source code
+
+`git clone ssh://<your_id>@otctools.jf.intel.com:29418/testkit-lite.git`
+
+* Switch to "testkit-lite" directory, and execute command as below to finish the installation:
+
+`python ./setup.py build && python ./setup.py install`
+
+###Install Tinyweb on Host for Windows device web testing
+ `cd testkit-lite-<version>/web-test-utilities/tinyweb/<arch>`
+ `cp -r tinyweb /opt/home/developer/ `
+ `chmod a+x /opt/home/developer/tinyweb`
+ `cp -r cgi-getcookie /opt/home/developer/ `
+ `chmod a+x /opt/home/developer/cgi-getcookie`
+ `cp -r cgi-getfield /opt/home/developer/ `
+ `chmod a+x /opt/home/developer/cgi-getfield`
+ `cp -r libmongoose.so /opt/home/developer/ `
+ `chmod 666 /opt/home/developer/libmongoose.so`
+ `cp -r echo.so /opt/home/developer/  `
+ `chmod 666 /opt/home/developer/echo.so`
+ `cp server.pem /opt/home/developer/  `
+ `chmod 666 /opt/home/developer/server.pem`
+ `ln -s /usr/lib/x86_64-linux-gnu/libssl.so.1.0.0 /opt/home/developer/libssl.so`
+ `ln -s /usr/lib/x86_64-linux-gnu/libcrypto.so.1.0.0 /opt/home/developer/libcrypto.so`
