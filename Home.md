@@ -44,4 +44,5 @@ Connect Target Device to Host with USB line. ...
 ### Install from deb/rpm package
 * download released tar ball testkit-lite tar ball and unzip it to local folder
 * for Ubuntu OS, use deb package to install testkit-lite
+
 `sudo dpkg -i testkit-lite-<version>_all.deb`
