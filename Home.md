@@ -98,4 +98,21 @@ Connect Target Device to Host with USB line. ...
 * Download tar ball of web-tct, unzip it and execute tct-config-device.sh, the testkit-stub will be installed automatically
 
 `cd <web-tct-dir>/tools`
+
 `./tct-config-device.sh`
+
+### Install from binaries
+* testkit-stub executable binary files (armv7l, ia32, ia64) are provided in same public release repo of testkit-lite
+* choose the proper arch-version for your target, and deploy it with the command-lines below
+
+`sdb push testkit-stub-<arch> /opt/home/developer/testkit-stub`
+
+`sdb shell chmod +x /opt/home/developer/testkit-stub`
+
+For several Web test suite, Tinyweb is required as a web server that runs on the device and provides possible test resources (HTTP directory, CGI, WebSocket service) for Web TCs.
+
+### Install testkit-stub on Windows device
+* Copy the binary of testkit-stub into the same folder with “pthreadGC2.dll”.
+* For deploying “pthreadGC2.dll”
+** Dowload the release package of “pthread-w32” from https://www.sourceware.org/pthreads-win32/
+** extract the release package, the dll is in <PTHREAD-W32_HOME>\Pre-built.2/dll\x86\pthreadGC2.dll
