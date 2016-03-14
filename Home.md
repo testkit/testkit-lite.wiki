@@ -95,3 +95,7 @@ Connect Target Device to Host with USB line. ...
 **Testkit-stub** is an necessary test resource which works as a test stub during testing on target device.
 
 ### Install with web-TCT deployment
+* Download tar ball of web-tct, unzip it and execute tct-config-device.sh, the testkit-stub will be installed automatically
+
+`cd <web-tct-dir>/tools`
+`./tct-config-device.sh`
