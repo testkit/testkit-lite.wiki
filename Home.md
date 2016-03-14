@@ -46,3 +46,10 @@ Connect Target Device to Host with USB line. ...
 * for Ubuntu OS, use deb package to install testkit-lite
 
 `sudo dpkg -i testkit-lite-<version>_all.deb`
+
+* for TIZEN OS, use rpm pacakge to install testkit-lite
+
+`sudo rpm -ivh testkit-lite-<version>.<architecture>.rpm`
+
+### Install from Source Code
+* Download latest source code
