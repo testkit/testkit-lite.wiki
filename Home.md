@@ -90,3 +90,8 @@ Connect Target Device to Host with USB line. ...
  `ln -s /usr/lib/x86_64-linux-gnu/libssl.so.1.0.0 /opt/home/developer/libssl.so`
 
  `ln -s /usr/lib/x86_64-linux-gnu/libcrypto.so.1.0.0 /opt/home/developer/libcrypto.so`
+
+## Installation on Target Device
+**Testkit-stub** is an necessary test resource which works as a test stub during testing on target device.
+
+### Install with web-TCT deployment
