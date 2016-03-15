@@ -20,4 +20,10 @@ On Ubuntu host, below components have to be installed.
 * tinyweb
 
 ###　Testkit-lite Deployment
-Please refer testkit-lite installation command for executing test suites on Windows device:
+Please refer [testkit-lite installation](https://github.com/testkit/testkit-lite/wiki/Testkit-lite) command for executing test suites on Windows device:
+
+`$testkit-lite -f <TEST_DEFINITION_XML_PATH>/tests.xml --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
+### Tinyweb Deployment
+Please refer [Tinyweb installation on Ubuntu Host](https://github.com/testkit/testkit-lite/wiki/Testkit-lite) for installing tinyweb on Ubuntu. After the tinyweb is installed, docroot should be deployed.
+* Get the docroot package webapi-server-docroot-tests from test suites release packages
+* Unzip the package webapi-service-docroot-tests
