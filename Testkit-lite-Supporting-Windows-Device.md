@@ -98,12 +98,15 @@ Validating if the TcpMon works correctly.
   `      $tinyweb -ssl_certificate <CERTIFICATE_FILE_PATH>/server.pem -document_root <DOC_ROOT_PATH>/docroot -listening_ports 8080, 80801,8082,8083,8443s`
 * Step 6: Deploy the corresponding msi/zip file under docroot folder
 * Step 7: Execute the "inst.py" script in suite package to install test suite
+
   `      $python inst.py -i -d <DEVIE_IP> -m <HOST_IP>`
 * Step 8: execute testkit-lite
+
   `      $testkit-lite -f <TEST_DEFINITION_XML_PATH>/tests.xml --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
 ## Executing multiple test suites
 
 * The first 6 steps are same with Single scenario.
 * Step 7 need to be repeated to install all involved test suites.
 * Step 8: execute testkit-lite
+
   `      $testkit-lite -f <TEST_DEFINITION_XML_1_PATH>/tests1.xml <TEST_DEFINITION_XML_2_PATH>/tests2.xml ... --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
