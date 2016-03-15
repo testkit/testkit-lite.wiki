@@ -4,3 +4,5 @@ This solution is for executing test cases on Windows device. main components：
 * testkit-stub is a native process running on test target, which work as proxy between test suite and testkit-lite.
 * Apache TcpMon is a HTTP proxy. which work on automatically forward HTTP require and response between different port and host.
 * stub-demon is a powershell script to provide single-thread HTTP server for managing stub operations including checking, launching and killing.
+
+# Architecture
