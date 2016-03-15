@@ -51,6 +51,7 @@ For checking if the tinyweb works:
 * Powershell script including stub-demon
 
 below is the deployed folder structure.
+
 ![](https://github.com/testkit/testkit-lite/blob/master/doc/resources/Folder_structure.png)
 
 ### Testkit-stub deployment
