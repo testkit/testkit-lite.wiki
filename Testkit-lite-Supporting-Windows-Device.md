@@ -12,3 +12,9 @@ This solution is for executing test cases on Windows device. main components：
 **testkit-stub** provide additional rest API：
 * **execute_cmd** and **execute_async_cmd**: for executing "xwalk.exe" and corresponding command for checking "xwalk.exe" status.
 * **powershell_install** and **powershell_uninstall**: for executing powershell scripts to download and install/uninstall test suite msi files.
+
+# Deployment
+## Deployment on Ubuntu Host
+On Ubuntu host, below components have to be installed.
+* testkit-lite
+* tinyweb
