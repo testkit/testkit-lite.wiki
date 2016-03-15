@@ -6,3 +6,9 @@ This solution is for executing test cases on Windows device. main components：
 * stub-demon is a powershell script to provide single-thread HTTP server for managing stub operations including checking, launching and killing.
 
 # Architecture
+
+![](https://github.com/testkit/testkit-lite/blob/master/doc/resources/Window_solution.png)
+
+**testkit-stub** provide additional rest API：
+* **execute_cmd** and **execute_async_cmd**: for executing "xwalk.exe" and corresponding command for checking "xwalk.exe" status.
+* **powershell_install** and **powershell_uninstall**: for executing powershell scripts to download and install/uninstall test suite msi files.
