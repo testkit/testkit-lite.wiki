@@ -122,4 +122,5 @@ For deploying “pthreadGC2.dll”
 * Download the jar from [https://code.google.com/p/tcpmon/](https://code.google.com/p/tcpmon/)
 
 ## Testkit-lite User Guide
-* Testkit-lite User Guide (for end user):Testkit-lite user guide.pdf
+* Testkit-lite User Guide (for end user):[testkit-lite_user_guide.pdf](https://github.com/testkit/testkit-lite/raw/master/doc/testkit-lite_user_guide.pdf)
+* Testkit-lite Tutorial (for test case developer): [testkit-lite_tutorial.pdf](https://github.com/testkit/testkit-lite/blob/master/doc/testkit-lite_tutorial.pdf)
