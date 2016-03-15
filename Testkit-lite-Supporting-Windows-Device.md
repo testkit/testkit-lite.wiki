@@ -18,3 +18,6 @@ This solution is for executing test cases on Windows device. main components：
 On Ubuntu host, below components have to be installed.
 * testkit-lite
 * tinyweb
+
+###　Testkit-lite Deployment
+Please refer testkit-lite installation command for executing test suites on Windows device:
