@@ -66,3 +66,44 @@ Copy the stub binary and dll into c:\stub
 command for launching testkit-stub:
 
 `c:\stub\>testkit-stub.exe`
+
+### PowerShell Script deployment
+* Get the script from download.ps1, uninstall.ps1 and stub_demon.ps1
+* Copy the 3 scripts into c:\stub\powershell\
+* Create a new package c:\stub\packages\
+### Apache TcpMon deployment
+* Installing Java SE Runtime Environment
+* Download the jar from https://code.google.com/p/tcpmon/
+* Launching TcpMon with command
+
+    `c:\<TCP_MON_HOME>\>java -cp .\tcpmon-1.1.jar com.codegoogle.tcpmon.MainWindow `
+* Config the TcpMon to add 8080, 8081, 8082, 8083, 8084, 8443 port, the server name should be the host ip.
+* Config the TcpMon to forward 127.0.0.1:9090 on local port 9000. This connection work for stub-demon.
+Validating if the TcpMon works correctly.
+* open browser on Windows device
+* enter address http://127.0.0.1:8080/, the web runner should be shown.
+* enter address http://127.0.0.1:8080/packages, the suite packages should be listed.
+* the suites are unziped, the suite folder list and corresponding msi file should be available on http://127.0.0.1:8080/packages/opt/ and http://127.0.0.1:8080/packages/opt/<SUITE_NAME>
+
+# Usage Scenerio
+
+## Executing single test suites
+
+* Step 1: Launch TcpMon on Windows device, and configure the forward connection 127.0.0.1:9090 --> localhost:9000 for stub-demon
+* Step 2: If the test suites need tinyweb supports. configure the forward for tinyweb_host:8080, 8081, 8082, 8083 and 8443.
+* Step 3: Launch stub-demon as administrator on Windows device
+* Step 4: Validate stub-demon works correctly via browser with address "http://127.0.0.1:9000/launch_stub". testkit-stub is supposed to be launched by this step.
+* Step 5: Launch tinyweb on Ubuntu host
+
+  `      $tinyweb -ssl_certificate <CERTIFICATE_FILE_PATH>/server.pem -document_root <DOC_ROOT_PATH>/docroot -listening_ports 8080, 80801,8082,8083,8443s`
+* Step 6: Deploy the corresponding msi/zip file under docroot folder
+* Step 7: Execute the "inst.py" script in suite package to install test suite
+  `      $python inst.py -i -d <DEVIE_IP> -m <HOST_IP>`
+* Step 8: execute testkit-lite
+  `      $testkit-lite -f <TEST_DEFINITION_XML_PATH>/tests.xml --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
+## Executing multiple test suites
+
+* The first 6 steps are same with Single scenario.
+* Step 7 need to be repeated to install all involved test suites.
+* Step 8: execute testkit-lite
+  `      $testkit-lite -f <TEST_DEFINITION_XML_1_PATH>/tests1.xml <TEST_DEFINITION_XML_2_PATH>/tests2.xml ... --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
