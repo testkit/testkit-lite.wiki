@@ -87,7 +87,7 @@ Validating if the TcpMon works correctly.
 
 # Usage Scenerio
 
-## Executing single test suites
+## Executing single Web Test Suites
 
 * Step 1: Launch TcpMon on Windows device, and configure the forward connection 127.0.0.1:9090 --> localhost:9000 for stub-demon
 * Step 2: If the test suites need tinyweb supports. configure the forward for tinyweb_host:8080, 8081, 8082, 8083 and 8443.
@@ -103,10 +103,17 @@ Validating if the TcpMon works correctly.
 * Step 8: execute testkit-lite
 
   `      $testkit-lite -f <TEST_DEFINITION_XML_PATH>/tests.xml --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
-## Executing multiple test suites
-
-* The first 6 steps are same with Single scenario.
+## Executing multiple Web Test Suites
+* The first 6 steps are same with the scenario of Single Web test suite.
 * Step 7 need to be repeated to install all involved test suites.
 * Step 8: execute testkit-lite
 
   `      $testkit-lite -f <TEST_DEFINITION_XML_1_PATH>/tests1.xml <TEST_DEFINITION_XML_2_PATH>/tests2.xml ... --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
+## Executing Native Test Suites
+The native test suite could be executed in the Web testing context. For only executing Native test suites, above steps can be simplied as below.
+* Step 1: Launch TcpMon on Windows device, and configure the forward connection 127.0.0.1:9090 --> localhost:9000 for stub-demon
+* Step 2: Launch stub-demon as administrator on Windows device
+* Step 3: Validate stub-demon works correctly via browser with address "http://127.0.0.1:9000/launch_stub". testkit-stub is supposed to be launched by this step.
+* Step 4: execute testkit-lite
+
+  `      $testkit-lite -f <TEST_DEFINITION_XML_PATH>/tests.xml --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
