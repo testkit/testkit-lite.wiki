@@ -129,6 +129,7 @@ For some cases which need load extensions library when launching crosswalk, a ne
 `           <testcase ...>`
 
 `            ...`
+
 The environment deployment is same with the Web testing on Windows. The execution command is below:
 
  `      $testkit-lite -f <TEST_DEFINITION_XML_PATH>/tests.xml --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
