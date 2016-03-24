@@ -118,3 +118,17 @@ The native test suite could be executed in the Web testing context. For only exe
 * Step 4: execute testkit-lite
 
   `      $testkit-lite -f <TEST_DEFINITION_XML_PATH>/tests.xml --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
+
+## Executing Test Suites with XWalk-Extensions
+For some cases which need load extensions library when launching crosswalk, a new attribute should be defined in the element set in 'tests.xml' like below:
+
+`<suite ...>`
+
+`   <set name="SET_NAME" type="js" extension="EXTENSION_RELATIVE_PATH">`
+
+`           <testcase ...>`
+
+`            ...`
+The environment deployment is same with the Web testing on Windows. The execution command is below:
+
+ `      $testkit-lite -f <TEST_DEFINITION_XML_PATH>/tests.xml --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
