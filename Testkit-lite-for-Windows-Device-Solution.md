@@ -109,6 +109,7 @@ Validating if the TcpMon works correctly.
 * Step 8: execute testkit-lite
 
   `      $testkit-lite -f <TEST_DEFINITION_XML_1_PATH>/tests1.xml <TEST_DEFINITION_XML_2_PATH>/tests2.xml ... --comm windowshttp --deviceid <WINDOWS_DEVICE_IP_ADDRESS>`
+
 ## Executing Native Test Suites
 The native test suite could be executed in the Web testing context. For only executing Native test suites, above steps can be simplied as below.
 * Step 1: Launch TcpMon on Windows device, and configure the forward connection 127.0.0.1:9090 --> localhost:9000 for stub-demon
